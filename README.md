@@ -1,6 +1,6 @@
 # E-commerce de Eletrônicos
 
-> Loja virtual de eletrônicos com vitrine para o Cliente, painel do Administrador e fila do Operador Logístico. Projeto final da disciplina **Fundamentos de Desenvolvimento Web** (UTFPR, Santa Helena), em que o front-end foi construído por uma **orquestração multiagente com loop de verificação e curadoria humana de regras**.
+> Loja virtual de eletrônicos com vitrine para o Cliente, painel do Administrador e fila do Operador Logístico. Projeto final da disciplina **Sistemas Web** (UTFPR, Santa Helena), em que o front-end foi construído por uma **orquestração multiagente com loop de verificação e curadoria humana de regras**.
 
 [![CI](https://img.shields.io/github/actions/workflow/status/gustavo-mazur/ecommerce-eletronicos/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/gustavo-mazur/ecommerce-eletronicos/actions/workflows/ci.yml)
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-black?style=flat-square)
@@ -264,7 +264,7 @@ O Playwright precisa dos navegadores instalados na máquina. Instale uma vez com
 
 ## Autoria e créditos
 
-Projeto feito em dupla para a disciplina **Fundamentos de Desenvolvimento Web**, na **UTFPR, câmpus Santa Helena**.
+Projeto feito em dupla para a disciplina **Sistemas Web**, na **UTFPR, câmpus Santa Helena**.
 
 - **[Caio Macedo](https://github.com/maiocacedo): back-end completo.** Toda a API (`apps/api`): NestJS, TypeORM, PostgreSQL 18, autenticação e sessão, estoque e pedidos com concorrência, gateway simulado, webhooks, outbox e SSE, seed e testes. Escreveu o **CI**. Também dirigiu agentes de IA no back-end, com um fluxo adaptado do que usei no front ([`docs/piloto-loop/orquestracao/backend/`](./docs/piloto-loop/orquestracao/backend/)). É meu parceiro de longa data de projetos, e esta entrega não existiria sem ele.
 - **[Gustavo](https://github.com/gustavo-mazur): front-end e documentação.** Todo o `apps/web` (Next.js, BFF, telas, Design System, testes), a orquestração multiagente com loop de verificação, a curadoria das regras e toda a documentação em `docs/`, incluindo os slides.
