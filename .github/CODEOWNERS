@@ -1,14 +1,14 @@
 # .github/CODEOWNERS
-# Donos: GUSTAVOHOOO e maiocacedo (Caio Macedo). A divisão Front-end x Back-end ainda não foi
+# Donos: gustavo-mazur e maiocacedo (Caio Macedo). A divisão Front-end x Back-end ainda não foi
 # fixada, então os dois respondem por todas as áreas. Com "Require review from Code Owners",
 # o autor do PR é um dos donos e o outro precisa aprovar: aprovação dupla (ADR-0004, RNF-MAN-03).
 
 # Contrato OpenAPI, tipos gerados e DTOs
-/packages/contrato/    @GUSTAVOHOOO @maiocacedo
-/docs/contrato/        @GUSTAVOHOOO @maiocacedo
+/packages/contrato/    @gustavo-mazur @maiocacedo
+/docs/contrato/        @gustavo-mazur @maiocacedo
 
 # Aplicações e infraestrutura
-/apps/web/             @GUSTAVOHOOO @maiocacedo
-/apps/api/             @GUSTAVOHOOO @maiocacedo
-/infra/                @GUSTAVOHOOO @maiocacedo
-/.github/              @GUSTAVOHOOO @maiocacedo
+/apps/web/             @gustavo-mazur @maiocacedo
+/apps/api/             @gustavo-mazur @maiocacedo
+/infra/                @gustavo-mazur @maiocacedo
+/.github/              @gustavo-mazur @maiocacedo
